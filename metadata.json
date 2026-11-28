@@ -1,0 +1,6 @@
+{
+  "name": "ArrowCube",
+  "description": "A tactile 3D arrow puzzle game on a rotatable 6-face cube where arrows wrap across faces and launch into space when unblocked, with dynamically generated progressive levels.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
